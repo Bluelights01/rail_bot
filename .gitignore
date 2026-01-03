@@ -1,0 +1,69 @@
+# ========================
+# Environment variables
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ========================
+# Virtual environments
+# ========================
+venv/
+env/
+.venv/
+ENV/
+virtualenv/
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+*.out
+
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ========================
+# Build / Distribution
+# ========================
+build/
+dist/
+*.egg-info/
+
+# ========================
+# Testing / Coverage
+# ========================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ========================
+# Telegram bot specific
+# ========================
+*.session
+*.sqlite3
+bot.db
+
+# ========================
+# Docker
+# ========================
+docker-compose.override.yml
